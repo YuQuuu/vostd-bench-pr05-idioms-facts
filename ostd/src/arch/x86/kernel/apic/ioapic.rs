@@ -1,7 +1,5 @@
 //! x86 I/O APIC redirection table driver.
 
-use core::ptr::NonNull;
-
 pub const MAX_REDIR_ENTRIES: u8 = 24;
 const TABLE_REG_BASE: u32 = 0x10;
 
